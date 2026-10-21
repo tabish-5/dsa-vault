@@ -41,19 +41,19 @@ public class PrintSubsequence {
         return result;
     }
     
-        private void helper(String s, int index, StringBuilder current, List<String> result) {
-            if (index == s.length()) {
-                result.add(current.toString());
-                return;
-            }
-    
-            helper(s, index + 1, current, result);
-    
-            current.append(s.charAt(index));
-            helper(s, index + 1, current, result);
-    
-            current.deleteCharAt(current.length() - 1);
+    private void helper(String s, int index, StringBuilder current, List<String> result) {
+        if (index == s.length()) {
+            result.add(current.toString());
+            return;
         }
+
+        helper(s, index + 1, current, result);
+
+        current.append(s.charAt(index));
+        helper(s, index + 1, current, result);
+
+        current.deleteCharAt(current.length() - 1);
+    }
 
 
     public static void main(String[] args) {
