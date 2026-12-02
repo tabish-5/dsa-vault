@@ -2,7 +2,7 @@
 
 echo Opening File1...
 start "" /b code "StriverATZ\Arrays\Hard\FourSum.java"
-timeout /t 1 /nobreak >nul
+
 
 echo Closing File1...
 powershell -command "$wshell = New-Object -ComObject WScript.Shell; $wshell.AppActivate('Visual Studio Code'); Start-Sleep -Milliseconds 300; $wshell.SendKeys('^w')"

@@ -1,5 +1,3 @@
-package StriverATZ.SlidingWindowTwoPointer.medium;
-
 import java.util.HashSet;
 
 public class LongestSubstringWithoutRepeatingCharacters {
