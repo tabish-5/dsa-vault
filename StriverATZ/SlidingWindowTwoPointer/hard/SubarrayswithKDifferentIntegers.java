@@ -6,7 +6,7 @@ public class SubarrayswithKDifferentIntegers {
     }
 
     private int atMost(int[] nums, int goal, HashMap<Integer, Integer> hm) {
-        int r = 0, sum = 0, res = 0;
+        int r = 0, res = 0;
         for (int l = 0; l < nums.length; l++) {
             // sum += nums[l];
             hm.put(nums[l], hm.getOrDefault(nums[l], 0) +1);
